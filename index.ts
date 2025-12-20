@@ -21,24 +21,9 @@ let categories: string[] = [];
 let cart: Record<string, number> = JSON.parse(localStorage.getItem('mars_cart') || '{}');
 let currentCategory = 'All'; // Track current category for search
 
-// Poster Click Effect
-const posterContainer = document.getElementById('hero-poster-container');
-const posterRipple = document.getElementById('poster-ripple');
-
-if (posterContainer && posterRipple) {
-    posterContainer.addEventListener('click', () => {
-        // Flash White
-        posterRipple.classList.remove('bg-white/0');
-        posterRipple.classList.add('bg-white/50');
-
-        startFireworks('fireworks-canvas'); // Trigger extra fireworks on click!
-
-        setTimeout(() => {
-            posterRipple.classList.remove('bg-white/50');
-            posterRipple.classList.add('bg-white/0');
-        }, 200);
-    });
-}
+// Poster Click Effect Removed due to UI Redesign
+// Code sections related to hero-poster-container and poster-ripple were removed 
+// as the element is no longer present in the DOM.
 
 async function loadProductData() {
     try {
@@ -238,7 +223,7 @@ function renderCategories() {
                     </svg>
                 </div>
             </div>
-            <div class="absolute bottom-0 left-0 h-1.5 w-0 bg-gradient-to-r from-yellow-400 via-orange-500 to-red-600 group-hover:w-full transition-all duration-500 z-30"></div>
+            <div class="absolute bottom-0 left-0 h-1.5 w-full md:w-0 md:group-hover:w-full animated-gradient-border transition-all duration-500 z-30"></div>
         </a>
     `}).join('');
 }

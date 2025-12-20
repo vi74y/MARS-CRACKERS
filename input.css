@@ -1,9 +1,22 @@
 @import "tailwindcss";
 
 @theme {
-    --animate-gradient-x: gradient-x 15s ease infinite;
+    --animate-gradient-x: gradient-x 3s linear infinite;
     --animate-float: float 6s ease-in-out infinite;
     --animate-fade-in-up: fade-in-up 0.8s ease-out forwards;
+    --animate-spin-slow: spin 8s linear infinite;
+    --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    --animate-shimmer-slide: shimmer-slide 3s infinite;
+
+    @keyframes shimmer-slide {
+        0% {
+            transform: translateX(-100%);
+        }
+
+        100% {
+            transform: translateX(100%);
+        }
+    }
 
     @keyframes gradient-x {
 
@@ -158,4 +171,21 @@
 
 .animate-delay-300 {
     animation-delay: 300ms;
+}
+
+/* Robust Gradient Animation Class */
+.animated-gradient-border {
+    background: linear-gradient(90deg, #facc15, #f97316, #dc2626, #facc15);
+    background-size: 200% 100%;
+    animation: gradient-move 2s linear infinite;
+}
+
+@keyframes gradient-move {
+    0% {
+        background-position: 0% 0%;
+    }
+
+    100% {
+        background-position: 200% 0%;
+    }
 }

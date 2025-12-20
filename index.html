@@ -288,23 +288,67 @@
 
                 <!-- Right Image (Poster) -->
                 <!-- Right Image (Poster) with Interactive Glow -->
-                <div class="md:w-1/2 flex justify-center md:justify-end relative group">
-                    <!-- Wrapper for Float Animation -->
-                    <div class="relative w-full max-w-lg transition transform duration-100 ease-out animate-float"
-                        id="hero-poster-container">
-
-                        <!-- Restored: Vibrant Background Glow -->
+                <!-- Right Content: Celebration Card (CSS Only) -->
+                <div class="md:w-1/2 flex justify-center md:justify-end relative">
+                    <div class="relative w-full max-w-md animate-float">
+                        <!-- Background Glow -->
                         <div
-                            class="absolute -inset-6 bg-gradient-to-r from-yellow-500 via-orange-500 to-red-600 rounded-3xl blur-3xl opacity-60 animate-pulse-slow z-0">
+                            class="absolute -inset-4 bg-gradient-to-r from-yellow-500 via-orange-600 to-red-600 rounded-[2rem] blur-2xl opacity-50 animate-pulse-slow">
                         </div>
 
-                        <!-- Image with Outer Glow -->
-                        <img src="./images/hero_image_new.jpg" alt="Happy Family Bursting Crackers"
-                            class="relative rounded-2xl border-2 border-white/20 w-full h-auto object-contain cursor-pointer z-10 animate-glow-pulse shadow-2xl">
+                        <!-- The Card -->
+                        <div
+                            class="relative bg-gradient-to-br from-red-900 via-orange-800 to-red-950 border-2 border-yellow-500/50 rounded-[2rem] p-8 xs:p-10 shadow-2xl flex flex-col items-center text-center overflow-hidden group">
 
-                        <!-- Click Ripple Overlay -->
-                        <div id="poster-ripple"
-                            class="absolute inset-0 bg-white/50 rounded-2xl opacity-0 pointer-events-none transition-opacity duration-300 z-30">
+                            <!-- Internal moving sheen -->
+                            <!-- Internal moving sheen (Automatic) -->
+                            <div
+                                class="absolute inset-0 bg-gradient-to-tr from-white/0 via-white/20 to-white/0 animate-shimmer-slide z-0 pointer-events-none">
+                            </div>
+
+                            <!-- Decorative Sparkles -->
+                            <div
+                                class="absolute top-4 right-4 text-yellow-300 text-3xl animate-spin-slow filter drop-shadow-md">
+                                ✨</div>
+                            <div
+                                class="absolute bottom-6 left-6 text-yellow-300 text-2xl animate-bounce filter drop-shadow-md">
+                                ✨</div>
+
+                            <!-- Content -->
+                            <div class="relative z-10 space-y-4">
+                                <div
+                                    class="inline-block px-4 py-1.5 rounded-full bg-gradient-to-r from-yellow-400 to-yellow-600 text-white text-xs font-black uppercase tracking-widest shadow-lg transform -rotate-2 border border-yellow-300">
+                                    Since 2024
+                                </div>
+
+                                <h2
+                                    class="text-4xl xs:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-b from-yellow-200 to-orange-100 drop-shadow-lg leading-tight">
+                                    MARS<br />CRACKERS
+                                </h2>
+
+                                <div
+                                    class="w-20 h-1.5 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full mx-auto shadow-sm">
+                                </div>
+
+                                <p class="text-orange-100 font-bold text-lg leading-relaxed drop-shadow-md">
+                                    Lighting up your celebrations with premium Sivakasi fireworks.
+                                </p>
+
+                                <div class="grid grid-cols-2 gap-3 w-full mt-4">
+                                    <div
+                                        class="bg-black/20 rounded-xl p-3 border border-yellow-500/30 backdrop-blur-sm hover:bg-black/30 transition">
+                                        <div class="text-3xl mb-1 filter drop-shadow-md">🏷️</div>
+                                        <div class="text-xs font-extrabold text-yellow-100 uppercase tracking-wide">
+                                            Wholesale<br>Prices</div>
+                                    </div>
+                                    <div
+                                        class="bg-black/20 rounded-xl p-3 border border-yellow-500/30 backdrop-blur-sm hover:bg-black/30 transition">
+                                        <div class="text-3xl mb-1 filter drop-shadow-md">🚚</div>
+                                        <div class="text-xs font-extrabold text-yellow-100 uppercase tracking-wide">
+                                            Express<br>Delivery</div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
