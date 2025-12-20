@@ -1,0 +1,14 @@
+id,name,category,categoryImage,price,originalPrice,image,unit
+sc-1,"2.75"" Kuruvi",Sound Crackers,./images/sound_crackers_premium.png,30,60,./images/KuruviCrackers.jpg,1 Pkt
+sc-2,"3.5"" Lakshmi",Sound Crackers,./images/sound_crackers_premium.png,45,90,./images/sound_crackers.png,1 Pkt
+sc-3,"4"" Gold Lakshmi",Sound Crackers,./images/sound_crackers_premium.png,80,160,./images/sound_crackers.png,1 Pkt
+sc-4,"15"" Atom bomb",Sound Crackers,./images/sound_crackers_premium.png,95,110,./images/Munna-Atom-Bomb-Special.jpeg,1 Box
+sp-1,7cm Electric Sparklers,Sparklers,./images/sparklers_premium.png,25,50,./images/sparklers.png,1 Box
+sp-2,10cm Colour Sparklers,Sparklers,./images/sparklers_premium.png,40,80,./images/sparklers.png,1 Box
+sp-3,15cm Green Sparklers,Sparklers,./images/sparklers_premium.png,90,180,./images/sparklers.png,1 Box
+fp-1,Flower Pot Small,Flower Pots,./images/flower_pots_premium.png,150,300,./images/flower_pots.png,1 Box
+fp-2,Flower Pot Big,Flower Pots,./images/flower_pots_premium.png,250,500,./images/flower_pots.png,1 Box
+gc-1,Ground Chakkar Big,Ground Chakkars,./images/ground_chakkars_premium.png,180,360,./images/ground_chakkars_premium.png,1 Box
+gc-2,Spinner Special,Ground Chakkars,./images/ground_chakkars_premium.png,220,440,./images/ground_chakkars_premium.png,1 Box
+rk-1,Rocket Bomb,Rockets,./images/rockets_premium.png,120,240,./images/rockets.png,1 Box
+rk-2,Rocket Box,Rockets,./images/rockets_premium.png,420,577,./images/rocketsdiwali.png,10 Pkt

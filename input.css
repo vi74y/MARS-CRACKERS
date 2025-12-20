@@ -78,6 +78,9 @@
             box-shadow: 0 0 40px rgba(255, 165, 0, 0.8), 0 0 80px rgba(255, 69, 0, 0.6);
         }
     }
+
+    /* Custom Screen Breakpoints */
+    --breakpoint-xs: 375px;
 }
 
 /* Custom Utilities */
